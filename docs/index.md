@@ -1,4 +1,4 @@
-# Bienvenue sur PilotageSYS
+# Bienvenue sur PilotageSys
 
 Ingénieur en informatique, j'interviens sur l'administration système, la sécurité des systèmes d'information, la protection des données et la gouvernance numérique, avec une approche sobre, maintenable et fondée sur les standards ouverts, attentive aux enjeux de souveraineté numérique et d'usage maîtrisé de l'IA.
 
