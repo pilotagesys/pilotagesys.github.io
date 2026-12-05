@@ -8,3 +8,5 @@ Ingénieur en informatique, j'interviens sur l'administration système, la sécu
 - **[Gouvernance et Accompagnement](gouvernance.md)** : Conformité RGPD, pilotage de sécurité (PSSI/SMSI), management d'équipes, gestion budgétaire et ingénierie pédagogique.
 - **[Domaines d'expertise technique](expertise.md)** : Infrastructures Linux et cloud souverain, sécurisation des flux et réseaux, services applicatifs et résilience.
 - **[Manifeste](manifeste.md)** : Principes de simplicité, logiciels libres, sobriété technique et indépendance opérationnelle.
+
+---
