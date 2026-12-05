@@ -27,15 +27,16 @@ long_line_behaviour=1
 long_line_column=72
 
 [files]
-current_page=0
+current_page=2
 FILE_NAME_0=370;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2Findex.md;0;4
 FILE_NAME_1=404;YAML;0;EUTF-8;1;1;0;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fmkdocs.yml;0;4
+FILE_NAME_2=0;YAML;0;EUTF-8;1;1;0;%2Fhome%2Fpierre%2Fprojets%2Fpilotagecap%2Fmkdocs.yml;0;4
 
 [VTE]
 last_dir=/home/pierre
 
 [prjorg]
-expanded_paths=/home/pierre/projets/pilotagesys;
+expanded_paths=/home/pierre/projets/pilotagesys/docs;
 source_patterns=*.c;*.C;*.cpp;*.cxx;*.c++;*.cc;*.m;
 header_patterns=*.h;*.H;*.hpp;*.hxx;*.h++;*.hh;
 ignored_dirs_patterns=.*;CVS;
