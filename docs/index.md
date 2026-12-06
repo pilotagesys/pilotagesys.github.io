@@ -1,5 +1,5 @@
 
-# Bienvenue sur Pilotage SYS
+# Accueil
 
 Ingénieur en informatique, j'accompagne des structures et des publics sur l'administration système, la sécurité des systèmes d'information, la gouvernance numérique et l'enseignement. 
 
