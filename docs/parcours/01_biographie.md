@@ -20,4 +20,4 @@
 
 * Ce site rassemble mes projets, mes expérimentations et mes réflexions autour des technologies numériques et de leur transmission.
 * Vous y trouverez des articles, des ressources et des retours d'expérience issus de ma pratique professionnelle et de mes activités d'enseignement.
-* Si mes travaux ou mon profil vous intéressent pour des missions d'expertise, d'audit ou de formation, vous pouvez me contacter à l'adresse suivante : [net6@msn.com](mailto:net6@msn.com).
+* Si mes travaux ou mon profil vous intéressent pour des missions d'expertise, d'audit ou de formation, vous pouvez me contacter à l'adresse suivante : [@](mailto:@m).

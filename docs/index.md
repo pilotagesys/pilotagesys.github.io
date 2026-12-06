@@ -8,4 +8,4 @@ J'ai à cœur de défendre une approche sobre, maintenable et fondée sur les st
 ### Pour aller plus loin
 
 - Lire le [Manifeste](parcours/manifeste.md)
-- Écrire : [net6@msn.com](mailto:net6@msn.com)
+- Écrire : [@](mailto:@)

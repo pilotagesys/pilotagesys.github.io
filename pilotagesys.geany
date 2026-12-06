@@ -27,18 +27,13 @@ long_line_behaviour=1
 long_line_column=72
 
 [files]
-current_page=2
-FILE_NAME_0=526;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2Findex.md;0;4
-FILE_NAME_1=0;Markdown;0;EUTF-8;1;1;0;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2Fparcours%2F01_biographie.md;0;4
-FILE_NAME_2=0;Markdown;0;EUTF-8;1;1;0;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2Fparcours%2F03_expertise_gouvernance.md;0;4
-FILE_NAME_3=0;Markdown;0;EUTF-8;1;1;0;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2Fparcours%2F04_manifeste.md;0;4
-FILE_NAME_4=0;Markdown;0;EUTF-8;1;1;0;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2Fparcours%2F02_expertise_technique.md;0;4
+current_page=-1
 
 [VTE]
 last_dir=/home/pierre
 
 [prjorg]
-expanded_paths=/home/pierre/projets/pilotagesys;
+expanded_paths=/home/pierre/projets/pilotagesys/docs/parcours;
 source_patterns=*.c;*.C;*.cpp;*.cxx;*.c++;*.cc;*.m;
 header_patterns=*.h;*.H;*.hpp;*.hxx;*.h++;*.hh;
 ignored_dirs_patterns=.*;CVS;
