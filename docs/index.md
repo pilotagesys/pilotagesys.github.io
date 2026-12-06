@@ -1,12 +1,9 @@
-# Bienvenue sur Pilotage SYS
 
-Ingénieur en informatique, j'interviens sur l'administration système, la sécurité des systèmes d'information, la protection des données et la gouvernance numérique, avec une approche sobre, maintenable et fondée sur les standards ouverts, attentive aux enjeux de souveraineté numérique et d'usage maîtrisé de l'IA.
+# Pilotage SYS
 
-## Navigation
+Ingénieur en informatique, j'accompagne des structures et des publics sur l'administration système, la sécurité des systèmes d'information, la gouvernance numérique et l'enseignement. J'ai à cœur de défendre une approche sobre, maintenable et fondée sur les standards ouverts, attentive à la souveraineté numérique et à un usage lucide et maîtrisé de l'IA.
 
-- **[Biographie](biographie.md)** : Ingénieur diplômé, directeur de systèmes d'information, fonctions DPO/RSSI et enseignement universitaire.
-- **[Gouvernance et Accompagnement](gouvernance.md)** : Conformité RGPD, pilotage de sécurité (PSSI/SMSI), management d'équipes, gestion budgétaire et ingénierie pédagogique.
-- **[Domaines d'expertise technique](expertise.md)** : Infrastructures Linux et cloud souverain, sécurisation des flux et réseaux, services applicatifs et résilience.
-- **[Manifeste](manifeste.md)** : Principes de simplicité, logiciels libres, sobriété technique et indépendance opérationnelle.
+### Pour aller plus loin
 
----
+- Lire le [Manifeste](parcours/manifeste.md)
+- Écrire : [net6@msn.com](mailto:net6@msn.com)
