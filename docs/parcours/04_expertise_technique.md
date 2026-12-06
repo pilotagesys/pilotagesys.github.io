@@ -1,4 +1,4 @@
-# Domaines d'expertise technique
+# Expertise technique
 
 ## Infrastructures & Systèmes (La couche basse)
 
