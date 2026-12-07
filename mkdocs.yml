@@ -12,8 +12,6 @@ theme:
     accent: indigo
   features:
     - navigation.indexes
-    - navigation.sections
-    - navigation.expand
     - search.suggest
     - search.highlight
 

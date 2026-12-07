@@ -1,6 +1,6 @@
 [editor]
-line_wrapping=false
-line_break_column=72
+line_wrapping=true
+line_break_column=80
 auto_continue_multiline=true
 
 [file_prefs]
@@ -28,13 +28,13 @@ long_line_column=72
 
 [files]
 current_page=0
-FILE_NAME_0=972;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2Findex.md;0;4
+FILE_NAME_0=354;YAML;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fmkdocs.yml;0;4
 
 [VTE]
 last_dir=/home/pierre
 
 [prjorg]
-expanded_paths=/home/pierre/projets/pilotagesys/docs;
+expanded_paths=/home/pierre/projets/pilotagesys;
 source_patterns=*.c;*.C;*.cpp;*.cxx;*.c++;*.cc;*.m;
 header_patterns=*.h;*.H;*.hpp;*.hxx;*.h++;*.hh;
 ignored_dirs_patterns=.*;CVS;
