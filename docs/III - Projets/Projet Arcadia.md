@@ -1,4 +1,4 @@
-# Arcadia
+# Projet Arcadia
 
 **Arcadia est un projet francophone d'apprentissage du numérique fondé sur les logiciels libres.**
 
