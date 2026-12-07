@@ -1,5 +1,5 @@
 
-# Accompagnment
+# Accompagnement
 
 ## Enseignement
 
@@ -10,6 +10,7 @@
 ## Ingénierie Pédagogique
 
 * Projet Arcadia : Méthode francophone d'autonomie numérique et de professionnalisation fondée sur les logiciels libres.
-* Association Astrolab : Programme d"accompagnement pour la montée en compétences et la reconversion professionnelle. 
+* Astrolab : Programme d"accompagnement pour la montée en compétences et la reconversion professionnelle.
+* Projet Autonomie : Retrouver confiance dans sa capacité à apprendre, se libérer de la peur, apprendre à devenir autonome. 
 
 
