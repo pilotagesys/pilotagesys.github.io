@@ -1,4 +1,3 @@
-
 site_name: Pilotage SYS
 site_description: Documentation et outils
 copyright: '© 2026 PilotageSYS - Tous droits réservés'
@@ -18,3 +17,7 @@ theme:
 plugins:
   - search
   - awesome-pages
+
+markdown_extensions:
+  - toc:
+      toc_depth: 0
