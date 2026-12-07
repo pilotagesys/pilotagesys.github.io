@@ -27,18 +27,14 @@ long_line_behaviour=1
 long_line_column=72
 
 [files]
-current_page=2
-FILE_NAME_0=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2FI%20-%20Parcours%2F03_expertise_technique.md;0;4
-FILE_NAME_1=13;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2FI%20-%20Parcours%2F04_expertise_gouvernance.md;0;4
-FILE_NAME_2=677;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2FI%20-%20Parcours%2F05_accompagnement.md;0;4
-FILE_NAME_3=621;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fprojetarcadia%2Fdocs%2Findex.md;0;4
-FILE_NAME_4=3918;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fprojetarcadia%2Fdocs%2FPrésentation%2FLe%20projet.md;0;4
+current_page=0
+FILE_NAME_0=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2FIII%20-%20Projets%2FProjet%20Arcadia.md;0;4
 
 [VTE]
 last_dir=/home/pierre
 
 [prjorg]
-expanded_paths=/home/pierre/projets/pilotagesys/docs/I - Parcours;/home/pierre/projets/pilotagesys/docs/II - Interventions;
+expanded_paths=/home/pierre/projets/pilotagesys/docs/I - Parcours;/home/pierre/projets/pilotagesys/docs/II - Interventions;/home/pierre/projets/pilotagesys/docs/III - Projets;
 source_patterns=*.c;*.C;*.cpp;*.cxx;*.c++;*.cc;*.m;
 header_patterns=*.h;*.H;*.hpp;*.hxx;*.h++;*.hh;
 ignored_dirs_patterns=.*;CVS;
