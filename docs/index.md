@@ -1,11 +1,18 @@
 
 # Accueil
 
-Ingénieur en informatique, j'accompagne des structures et des publics sur l'administration système, la sécurité des systèmes d'information, la gouvernance numérique et l'enseignement. 
+Ingénieur de recherche et ancien directeur des systèmes d'information, j'accompagne les structures publiques, les associations et les entreprises de taille intermédiaire pour remettre de la clarté dans leurs usages numériques.
 
-J'ai à cœur de défendre une approche sobre, maintenable et fondée sur les standards ouverts, attentive à la souveraineté numérique et à un usage lucide et maîtrisé de l'IA.
+Mon approche repose sur deux convictions : des systèmes sobres, maîtrisés et adaptés aux besoins réels, et une transmission accessible qui redonne de l'autonomie — aussi bien à des équipes techniques ou de direction qu'à des publics en insertion.
 
-### Pour aller plus loin
+Parcours, formats d'intervention, projets en cours : l'essentiel est ici. 
+Pour échanger sur un besoin ou un projet, contactez-moi directement.
+
+- Parcours : 25 ans d'expérience en informatique, gouvernance et formation.
+- Interventions : formats d'ateliers, diagnostics et accompagnements.
+- Projets : initiatives en cours (Arcadia, outils de sobriété documentaire).
+
+## Pour aller plus loin
 
 - Lire le [Manifeste](parcours/manifeste.md)
 - Écrire : [@](mailto:@)
