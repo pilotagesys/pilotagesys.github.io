@@ -28,17 +28,19 @@ long_line_column=72
 
 [files]
 current_page=4
-FILE_NAME_0=355;YAML;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fmkdocs.yml;0;4
-FILE_NAME_1=971;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2Findex.md;0;4
-FILE_NAME_2=0;None;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Frequirements.txt;0;4
-FILE_NAME_3=1999;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F02_interventions%2Finterventions.md;0;4
-FILE_NAME_4=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2FII%20-%20Interventions%2Finterventions.md;0;4
+FILE_NAME_0=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2FI%20-%20Parcours%2F03_expertise_technique.md;0;4
+FILE_NAME_1=13;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2FI%20-%20Parcours%2F04_expertise_gouvernance.md;0;4
+FILE_NAME_2=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2FI%20-%20Parcours%2F02_manifeste.md;0;4
+FILE_NAME_3=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2FI%20-%20Parcours%2F01_biographie.md;0;4
+FILE_NAME_4=436;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2FI%20-%20Parcours%2F05_accompagnement.md;0;4
+FILE_NAME_5=621;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fprojetarcadia%2Fdocs%2Findex.md;0;4
+FILE_NAME_6=1080;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fprojetarcadia%2Fdocs%2FPrésentation%2FLe%20projet.md;0;4
 
 [VTE]
 last_dir=/home/pierre
 
 [prjorg]
-expanded_paths=/home/pierre/projets/pilotagesys/docs/II - Interventions;
+expanded_paths=/home/pierre/projets/pilotagesys/docs/I - Parcours;/home/pierre/projets/pilotagesys/docs/II - Interventions;
 source_patterns=*.c;*.C;*.cpp;*.cxx;*.c++;*.cc;*.m;
 header_patterns=*.h;*.H;*.hpp;*.hxx;*.h++;*.hh;
 ignored_dirs_patterns=.*;CVS;

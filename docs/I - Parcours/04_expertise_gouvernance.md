@@ -1,4 +1,4 @@
-# Gouvernance et Accompagnement
+# Gouvernance
 
 ## Protections des Données & Conformité (DPO)
 
@@ -15,7 +15,3 @@
 * Pilotage d'équipes pluridisciplinaires (jusqu'à 25 collaborateurs).
 * Gestion budgétaire (600 K€/an) et conduite du changement sur des réseaux d'établissements à grande échelle.
 
-## Enseignement & Ingénierie Pédagogique
-
-* Charge d'enseignement universitaire en informatique (Licence).
-* Conception de maquettes pédagogiques et transmission des compétences informatiques.
