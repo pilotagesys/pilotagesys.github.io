@@ -27,24 +27,17 @@ long_line_behaviour=1
 long_line_column=72
 
 [files]
-current_page=5
-FILE_NAME_0=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F3%20-%20Programmes%2FProjet%20Arcadia.md;0;4
-FILE_NAME_1=443;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F3%20-%20Programmes%2FProjet%20Autonomie.md;0;4
-FILE_NAME_2=2357;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F3%20-%20Programmes%2F01_prog_num_auto.md;0;4
-FILE_NAME_3=2291;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F3%20-%20Programmes%2F02_prog_num_pro.md;0;4
-FILE_NAME_4=2471;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F3%20-%20Programmes%2F03_prog_num_dédideurs.md;0;4
-FILE_NAME_5=2559;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F3%20-%20Programmes%2F04_prog_formateurs.md;0;4
-FILE_NAME_6=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F2%20-%20Interventions%2F01_interventions.md;0;4
-FILE_NAME_7=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F2%20-%20Interventions%2F02_gourvernance.md;0;4
-FILE_NAME_8=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F2%20-%20Interventions%2F03_enseignements.md;0;4
-FILE_NAME_9=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F2%20-%20Interventions%2F04_formations.md;0;4
-FILE_NAME_10=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F2%20-%20Interventions%2F05_conférences.md;0;4
+current_page=0
+FILE_NAME_0=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F2%20-%20Expertise%2F01_expertise.md;0;4
+FILE_NAME_1=1151;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F2%20-%20Expertise%2F02_audit_gouvernance.md;0;4
+FILE_NAME_2=1179;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F2%20-%20Expertise%2F03_infra_sécurité.md;0;4
+FILE_NAME_3=1144;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F2%20-%20Expertise%2F04_rgpd_conformité.md;0;4
 
 [VTE]
 last_dir=/home/pierre
 
 [prjorg]
-expanded_paths=/home/pierre/projets/pilotagesys/docs/1 - Parcours;/home/pierre/projets/pilotagesys/docs/2 - Interventions;/home/pierre/projets/pilotagesys/docs/3 - Programmes;
+expanded_paths=/home/pierre/projets/pilotagesys/docs/1 - Parcours;/home/pierre/projets/pilotagesys/docs/2 - Expertise;/home/pierre/projets/pilotagesys/docs/3 - Programmes;
 source_patterns=*.c;*.C;*.cpp;*.cxx;*.c++;*.cc;*.m;
 header_patterns=*.h;*.H;*.hpp;*.hxx;*.h++;*.hh;
 ignored_dirs_patterns=.*;CVS;
