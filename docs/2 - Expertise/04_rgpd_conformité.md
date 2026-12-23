@@ -1,4 +1,4 @@
-## 🔐 Protection des données et conformité
+# 🔐 Protection des données et conformité
 
 **Maîtriser les données personnelles et les obligations associées.**
 
