@@ -33,3 +33,17 @@ L'objectif est de permettre aux participants de poursuivre leurs apprentissages 
 **Des participants plus confiants, capables d'utiliser les outils numériques du quotidien et de poursuivre leurs apprentissages en autonomie.**
 
 Le programme peut être adapté aux besoins des publics et proposé sous forme d'ateliers collectifs ou d'accompagnement individualisé.
+
+## 📅 Formats d'intervention
+
+Ce programme peut être adapté aux besoins des établissements, des associations et des organismes de formation.
+
+Plusieurs formats sont possibles :
+
+- **Sensibilisation** : conférence ou présentation de 1 à 2 heures.
+- **Atelier pratique** : séance de 2 à 4 heures autour d'un objectif précis.
+- **Formation courte** : une à deux journées de formation.
+- **Parcours progressif** : plusieurs séances réparties sur quelques semaines.
+- **Formation de formateurs** : sessions pratiques associant apprentissage, mise en situation et production de supports réutilisables.
+
+**Les contenus, les durées et les modalités sont définis avec la structure partenaire en fonction de ses besoins et des publics concernés.**
