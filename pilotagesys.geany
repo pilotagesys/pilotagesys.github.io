@@ -27,7 +27,11 @@ long_line_behaviour=1
 long_line_column=72
 
 [files]
-current_page=-1
+current_page=3
+FILE_NAME_0=1253;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F1%20-%20Parcours%2F04_profil_professionnel.md;0;4
+FILE_NAME_1=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F1%20-%20Parcours%2F01_biographie.md;0;4
+FILE_NAME_2=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F1%20-%20Parcours%2F03_références_expériences.md;0;4
+FILE_NAME_3=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F1%20-%20Parcours%2F02_ma_démarche.md;0;4
 
 [VTE]
 last_dir=/home/pierre
