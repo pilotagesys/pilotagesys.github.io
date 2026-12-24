@@ -8,3 +8,8 @@ Sur ta page methode.md :
 
 Sur ta page projets.md :
 Tu pourras lister 3 ou 4 fiches synthétiques détaillant des cas d'usage réels (ex: Audit de sécurité/DPO, Administration Cloud ARM/Linux, Structuration de maquette pédagogique).
+
+Trois programmes
+🌱 Autonomie numérique : retrouver confiance et devenir autonome.
+🎓 Professionnalisation numérique : acquérir des compétences utiles pour travailler.
+🧭 Culture numérique pour décideurs : comprendre pour mieux décider.
