@@ -15,6 +15,6 @@ Pour échanger sur un besoin ou un projet, contactez-moi directement.
 ## Pour aller plus loin
 
 - Lire : [Démarche](1 - Parcours/02_ma_démarche.md) - [Expertise](2 - Expertise/01_expertise.md) - [Programmes](3 - Programmes/00_présentation.md)
-- Pour me suivre, poser une question ou échanger entre pairs : [astro64x@proton.me](mailto:astro64x@proton.me?subject=PilotageSys%20-%20Contact)
 - PilotageSys : [https://pilotagesys.github.io/](https://pilotagesys.github.io/)
+- Pour me suivre, poser une question ou échanger entre pairs : [astro64x@proton.me](mailto:astro64x@proton.me?subject=PilotageSys%20-%20Contact)
 
