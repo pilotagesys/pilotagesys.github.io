@@ -10,9 +10,9 @@ Pour échanger sur un besoin ou un projet, contactez-moi directement.
 
 - Parcours : 25 ans d'expérience en informatique, gouvernance et formation.
 - Interventions : formats d'ateliers, diagnostics et accompagnements.
-- Projets : initiatives en cours (Arcadia, outils de sobriété documentaire).
+- Projets : initiatives en cours.
 
 ## Pour aller plus loin
 
-- Lire le [Manifeste](parcours/manifeste.md)
-- Écrire : [@](mailto:@)
+- Lire : [Démarche](1 - Parcours/02_ma_démarche.md) - [Programme](3 - Programmes/00_présentation.md)
+- [Me contacter](mailto:astro64x@proton.me?subject=PilotageSys%20-%20Contact)
