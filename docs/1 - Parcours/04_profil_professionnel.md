@@ -35,10 +35,4 @@ Une double compétence : **expertise technique et transmission des connaissances
 - Protection des données et conformité.
 - Formation, accompagnement et transmission des compétences numériques.
 
-## 🌐 Contact
-
-**PilotageSys** : [https://pilotagesys.github.io/](https://pilotagesys.github.io/)
-
-Contact professionnel : via le site.
-
 ---
