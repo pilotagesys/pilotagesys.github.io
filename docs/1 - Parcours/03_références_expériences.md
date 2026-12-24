@@ -6,8 +6,8 @@ Ces expériences m'ont appris à conjuguer expertise technique, responsabilités
 
 ## 🏛️ Direction et gouvernance des systèmes d'information
 
-- Direction d'une division informatique de **25 collaborateurs**, au service de plus de **6 000 utilisateurs et 230 établissements**.
-- Pilotage d'un budget annuel de **600 K€**, des infrastructures et de projets de transformation numérique.
+- **Direction d'équipes informatiques pluridisciplinaires** et pilotage d'infrastructures à grande échelle, au service de plusieurs milliers d'utilisateurs.
+- **Pilotage budgétaire et conduite de projets de transformation numérique** dans des organisations publiques et scientifiques.
 - Responsabilités en matière de gouvernance, de protection des données (DPO) et de sécurité des systèmes d'information (RSSI).
 
 ## 🖥️ Infrastructures et recherche scientifique
