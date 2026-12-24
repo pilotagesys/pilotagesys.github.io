@@ -27,21 +27,7 @@ long_line_behaviour=1
 long_line_column=72
 
 [files]
-current_page=13
-FILE_NAME_0=1038;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2Findex.md;0;4
-FILE_NAME_1=490;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F3%20-%20Programmes%2F00_présentation.md;0;4
-FILE_NAME_2=2071;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F1%20-%20Parcours%2F04_profil_professionnel.md;0;4
-FILE_NAME_3=2363;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F3%20-%20Programmes%2F01_prog_num_auto.md;0;4
-FILE_NAME_4=2297;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F3%20-%20Programmes%2F02_prog_num_pro.md;0;4
-FILE_NAME_5=2477;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F3%20-%20Programmes%2F03_prog_num_dédideurs.md;0;4
-FILE_NAME_6=2565;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F3%20-%20Programmes%2F04_prog_formateurs.md;0;4
-FILE_NAME_7=1149;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F2%20-%20Expertise%2F04_rgpd_conformité.md;0;4
-FILE_NAME_8=1184;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F2%20-%20Expertise%2F03_infra_sécurité.md;0;4
-FILE_NAME_9=1156;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F2%20-%20Expertise%2F02_audit_gouvernance.md;0;4
-FILE_NAME_10=844;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F2%20-%20Expertise%2F01_expertise.md;0;4
-FILE_NAME_11=3792;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F1%20-%20Parcours%2F03_références_expériences.md;0;4
-FILE_NAME_12=989;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F1%20-%20Parcours%2F02_ma_démarche.md;0;4
-FILE_NAME_13=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F1%20-%20Parcours%2F01_biographie.md;0;4
+current_page=-1
 
 [VTE]
 last_dir=/home/pierre

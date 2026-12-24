@@ -13,3 +13,5 @@ Ma démarche repose sur quatre principes :
 - 🤝 **Transmission et autonomie** : partager les connaissances, formaliser les procédures et permettre aux équipes de conserver la maîtrise de leurs outils.
 
 **Une solution réussie est une solution que les personnes peuvent comprendre, utiliser et faire évoluer durablement.**
+
+---

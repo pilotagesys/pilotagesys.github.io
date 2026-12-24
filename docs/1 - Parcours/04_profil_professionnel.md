@@ -40,3 +40,5 @@ Une double compétence : **expertise technique et transmission des connaissances
 **PilotageSys** : [https://pilotagesys.github.io/](https://pilotagesys.github.io/)
 
 Contact professionnel : via le site.
+
+---

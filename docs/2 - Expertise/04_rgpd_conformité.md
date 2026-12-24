@@ -23,3 +23,5 @@ Les interventions peuvent prendre différentes formes :
 - **Sensibilisation** : formation des personnels aux bonnes pratiques de protection des données.
 
 **Le périmètre, les livrables et les modalités sont définis avec la structure partenaire en fonction de ses besoins.**
+
+---

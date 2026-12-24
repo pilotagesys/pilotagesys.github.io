@@ -47,3 +47,5 @@ Plusieurs formats sont possibles :
 - **Formation de formateurs** : sessions pratiques associant apprentissage, mise en situation et production de supports réutilisables.
 
 **Les contenus, les durées et les modalités sont définis avec la structure partenaire en fonction de ses besoins et des publics concernés.**
+
+---

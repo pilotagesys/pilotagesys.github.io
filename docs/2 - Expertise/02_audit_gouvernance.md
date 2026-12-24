@@ -23,3 +23,5 @@ Les interventions peuvent prendre différentes formes :
 - **Transmission** : documentation et montée en compétences des équipes.
 
 **Le périmètre, les livrables et les modalités sont définis avec la structure partenaire en fonction de ses besoins.**
+
+---

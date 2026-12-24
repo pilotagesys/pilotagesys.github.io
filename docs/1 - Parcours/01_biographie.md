@@ -17,3 +17,5 @@ J'ai eu l'occasion de diriger des équipes pluridisciplinaires, de piloter des i
 🤝 Je m'intéresse également à la manière dont le numérique peut aider les personnes et les organisations à gagner en autonomie, en confiance et en compétences.
 
 Ces deux dimensions, **l'expertise technique et la transmission des savoirs**, constituent aujourd'hui le fil conducteur de mes activités et de mes projets.
+
+---

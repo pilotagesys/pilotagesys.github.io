@@ -8,3 +8,5 @@ Depuis plus de vingt-cinq ans, j'évolue dans les systèmes d'information, les i
 🧭 **Mon approche consiste à apporter de la clarté, de la sécurité et de la simplicité**, en privilégiant des solutions robustes, documentées et adaptées aux moyens de chaque organisation.
 
 🌱 L'objectif est de laisser aux équipes un environnement numérique qu'elles comprennent, maîtrisent et peuvent faire évoluer durablement.
+
+---
