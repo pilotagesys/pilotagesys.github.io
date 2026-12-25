@@ -1,14 +1,25 @@
 
 Reste à faire : 
-cv pdf en ligne.
-programmes pdf en ligne. 
+* cv pdf en ligne.
+* programmes pdf en ligne. 
 
+Idée utiles ?
+* section Article : mettre des articles de fond (pédagofique ou propesctive en raport avec moes convistions et mes programmes ) ou des retex tech ou pédagogiques ou des livrables ? ca donnerais une visibilté aux bailleurs, sans allourdir les autres sections qu resterais figées. ? 
 
+Chaque article doit partir d'une réalisation ou d'une méthode que j'ai effectivement expérimentée.
+Je veux transformer mes propres réalisations en démonstrations de valeur pour les organisations.
+C'est de l'incitation par des exemples compréhensibles pour les décideurs. Dans le domaine technologique autant que pédagogique u de gouvernance.
+Ca peut être un retex, ou une réalisation perso, ou une réalisation faite par un de mes bailleurs (anonymisée). 
 
+Surtout, ne pas limiter cette approche à la technique : 
+- Technologie : Comment mieux maîtriser la sécurité d'une infrastructure avec des moyens limités ?
+- Pédagogie	: Comment construire un parcours de formation adapté à des publics hétérogènes ?
+- Gouvernance : Comment transformer une multitude de besoins numériques en priorités réalisables ?
+- Organisation : Comment réduire la dépendance à une personne grâce à une documentation structurée ?
 
+« Vous rencontrez une problématique similaire dans votre organisation ? Échangeons sur votre contexte et vos besoins. »
 
-
-Option
+---
 
 Comment répondre aux exigences complètes d'un bailleur de fonds ?
 
