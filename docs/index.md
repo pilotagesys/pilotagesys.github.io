@@ -1,20 +1,25 @@
+# 🏠 Accueil
 
-# Accueil
+**Comprendre, choisir, agir.**
 
-Ingénieur de recherche et ancien directeur des systèmes d'information, j'accompagne les structures publiques, les associations et les entreprises de taille intermédiaire pour remettre de la clarté dans leurs usages numériques.
+Le numérique offre des possibilités considérables, mais sa complexité croissante peut devenir un obstacle pour les personnes comme pour les organisations.
 
-Mon approche repose sur deux convictions : des systèmes sobres, maîtrisés et adaptés aux besoins réels, et une transmission accessible qui redonne de l'autonomie — aussi bien à des équipes techniques ou de direction qu'à des publics en insertion.
+Après plus de vingt-cinq ans d'expérience dans les systèmes d'information, la gouvernance et l'enseignement, j'ai acquis une conviction : **pour avancer, il faut savoir où l'on va, faire des choix et aller à l'essentiel.**
 
-Parcours, formats d'intervention, projets en cours : l'essentiel est ici. 
-Pour échanger sur un besoin ou un projet, contactez-moi directement.
+🤝 J'accompagne les **entreprises, associations, établissements et organisations publiques** dans la compréhension, la sécurisation et la maîtrise de leur environnement numérique. J'aide également les personnes et les équipes à développer leurs compétences, leur confiance et leur autonomie.
 
-- Parcours : 25 ans d'expérience en informatique, gouvernance et formation.
-- Interventions : formats d'ateliers, diagnostics et accompagnements.
-- Projets : initiatives en cours.
+Mon approche privilégie des solutions **simples, robustes, sécurisées et documentées**, adaptées aux besoins réels et capables de durer.
 
-## Pour aller plus loin
+## 🧭 Pour découvrir mon travail
 
-- Lire : [Démarche](1 - Parcours/02_ma_démarche.md) - [Expertise](2 - Expertise/01_expertise.md) - [Programmes](3 - Programmes/00_présentation.md)
-- PilotageSys : [https://pilotagesys.github.io/](https://pilotagesys.github.io/)
-- Pour me suivre, poser une question ou échanger entre pairs : [astro64x@proton.me](mailto:astro64x@proton.me?subject=PilotageSys%20-%20Contact)
+- **👤 Parcours** : mon expérience, ma démarche et mes réalisations.
+- **🛡️ Expertise** : audit, gouvernance, infrastructures, sécurité et protection des données.
+- **🎓 Programmes** : autonomie numérique, professionnalisation, culture numérique et formation de formateurs.
 
+## 📬 Échanger
+
+Vous représentez une **entreprise, une association, un établissement ou une organisation publique** et souhaitez échanger sur un besoin ou un projet ?
+
+**Je serai heureux d'en discuter avec vous.**
+
+📧 **Contact :** astro64x@proton.me
