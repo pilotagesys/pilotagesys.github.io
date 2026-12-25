@@ -16,12 +16,11 @@ Ces expériences m'ont appris à conjuguer expertise technique, responsabilités
 - Responsabilité d'un centre de calcul scientifique et exploitation d'infrastructures de calcul distribuées.
 - Expérience des réseaux, de la sécurité informatique et des environnements scientifiques exigeants.
 
-## 📊 Données, études et applications de gestion
+## 📊 Analyse de données et intelligence décisionnelle
 
-- Expérience dans les études de marché, l'analyse de données et la planification stratégique au sein d'entreprises privées.
-- Responsabilité d'un centre de traitement de données, avec encadrement d'une équipe de **6 collaborateurs**.
-- Études, développement et interfaçage de bases de données, notamment dans le domaine de la gestion des ressources humaines.
-- Exploitation et valorisation des données au service de l'analyse et de la prise de décision.
+- **Études et analyse stratégique** : réalisation d'études de marché, analyses statistiques et planification média, à partir de données d'audience et de consommation.
+- **Pilotage d'un centre de données** : responsabilité de l'exploitation, de la production des analyses et de l'encadrement d'une équipe technique.
+- **Valorisation des données** : exploitation de bases de données professionnelles, croisement d'indicateurs, analyses et projections pour éclairer les décisions stratégiques.
 
 ## 🎓 Enseignement et transmission
 
