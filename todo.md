@@ -1,3 +1,12 @@
+C'est le parfait exemple de brique utile à charge mentale quasi nulle :
+Format ouvert et cohérent : .ods pour l'édition rapide dans LibreOffice Calc .pdf pour la lecture figée.
+Preuve de crédibilité immédiate : un responsable d'OF, un chef d'établissement ou un PME qui voit une trame carrée avec les bonnes rubriques (finalité, base légale, durées, sous-traitants, mesures techniques) comprend tout de suite que tu maîtrises le sujet — sans que tu aies eu à te vendre.
+
+Dans la même veine « bête mais hyper pratique », tu peux en glisser 2 ou 3 autres au fil de l'eau :
+* Fiche de traitement en ods ou pdf
+* Matrice de décision d'hébergement / cloud (souveraineté, réversibilité, chiffrement).
+* Check-list de démarrage de mission / cadrage (ce qu'il faut réunir avant un audit ou une session de formation).
+* Modèle de note de synthèse pour un comité de direction.
 
 Reste à faire : 
 * cv pdf en ligne.
