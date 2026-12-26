@@ -1,3 +1,9 @@
+
+----
+« Formats ouverts : tout est lisible directement ici et imprimable en PDF depuis votre navigateur. »
+
+---
+
 C'est le parfait exemple de brique utile à charge mentale quasi nulle :
 Format ouvert et cohérent : .ods pour l'édition rapide dans LibreOffice Calc .pdf pour la lecture figée.
 Preuve de crédibilité immédiate : un responsable d'OF, un chef d'établissement ou un PME qui voit une trame carrée avec les bonnes rubriques (finalité, base légale, durées, sous-traitants, mesures techniques) comprend tout de suite que tu maîtrises le sujet — sans que tu aies eu à te vendre.
@@ -22,7 +28,6 @@ Infrastructure d'entreprise : pourquoi sécuriser ne suffit plus ?
 
 ---
 
-
 Tu pourrais articuler ton expérience OCI autour de cinq questions :
 
 Pourquoi un serveur fonctionnel n'est-il pas nécessairement sécurisé ?
@@ -36,8 +41,6 @@ Réduire sa surface d'attaque, contrôler les accès, limiter les privilèges et
 
 Comment ai-je abordé cette problématique sur mon infrastructure OCI ?
 Présenter tes choix concrets : sécurisation SSH, filtrage réseau, Cloudflare, supervision, sauvegardes et documentation, en précisant ce que tu as effectivement déployé.
-
-
 
 ---
 
