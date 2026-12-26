@@ -46,7 +46,7 @@ Plusieurs formats sont possibles :
 - **Atelier pratique** : séance de 2 à 4 heures autour d'un objectif précis.
 - **Formation courte** : une à deux journées de formation.
 - **Parcours progressif** : plusieurs séances réparties sur quelques semaines.
-- **Formation de formateurs** : sessions pratiques associant apprentissage, mise en situation et production de supports réutilisables.
+- **Sessions pratiques pour formateurs** : ateliers associant apprentissage, mise en situation et production de supports réutilisables.
 
 **Les contenus, les durées et les modalités sont définis avec la structure partenaire en fonction de ses besoins et des publics concernés.**
 

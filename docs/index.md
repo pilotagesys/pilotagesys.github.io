@@ -22,4 +22,4 @@ Vous représentez une **entreprise, une association, un établissement ou une or
 
 **Je serai heureux d'en discuter avec vous.**
 
-📧 **Contact :** astro64x@proton.me
+📧 **Contact :** [astro64x@proton.me](mailto:astro64x@proton.me)
