@@ -27,17 +27,8 @@ long_line_behaviour=1
 long_line_column=72
 
 [files]
-current_page=6
-FILE_NAME_0=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F4%20-%20Articles%2F00_articles.md;0;4
-FILE_NAME_1=87;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F4%20-%20Articles%2Fsecurite_infrastructure.md;0;4
-FILE_NAME_2=1233;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2Findex.md;0;4
-FILE_NAME_3=2565;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F3%20-%20Programmes%2F04_prog_formateurs.md;0;4
-FILE_NAME_4=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F3%20-%20Programmes%2F00_présentation.md;0;4
-FILE_NAME_5=499;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Ftodo.md;0;4
-FILE_NAME_6=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F5%20-%20Ressources%2F00_ressources.md;0;4
-FILE_NAME_7=3439;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F5%20-%20Ressources%2Fconseil_numérique_interne.md;0;4
-FILE_NAME_8=3705;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F5%20-%20Ressources%2Fverification_decideurs.md;0;4
-FILE_NAME_9=2239;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Fdocs%2F5%20-%20Ressources%2Ffiche_de_traitement.md;0;4
+current_page=0
+FILE_NAME_0=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagesys%2Ftodo.md;0;4
 
 [VTE]
 last_dir=/home/pierre
