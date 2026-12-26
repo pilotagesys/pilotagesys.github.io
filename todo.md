@@ -2,6 +2,44 @@
 Reste à faire : 
 * cv pdf en ligne.
 * programmes pdf en ligne. 
+De la configuration initiale à la protection continue : retour d'expérience sur la sécurisation d'une infrastructure cloud.
+
+L'angle de l'article
+
+---
+
+Infrastructure cloud : pourquoi sécuriser ne suffit plus ?
+Infrastructure d'entreprise : pourquoi sécuriser ne suffit plus ?
+
+---
+
+
+Tu pourrais articuler ton expérience OCI autour de cinq questions :
+
+Pourquoi un serveur fonctionnel n'est-il pas nécessairement sécurisé ?
+Une installation standard ne suffit pas à maîtriser les risques liés à l'exposition sur Internet.
+
+Pourquoi les configurations par défaut ne suffisent-elles plus ?
+Services inutiles, accès administratifs, mises à jour, permissions et interfaces exposées.
+
+Que signifie réellement durcir un serveur ?
+Réduire sa surface d'attaque, contrôler les accès, limiter les privilèges et surveiller son fonctionnement.
+
+Comment ai-je abordé cette problématique sur mon infrastructure OCI ?
+Présenter tes choix concrets : sécurisation SSH, filtrage réseau, Cloudflare, supervision, sauvegardes et documentation, en précisant ce que tu as effectivement déployé.
+
+
+
+---
+
+Ce que j'ajouterais, pour commencer, seulement 3 ou 4 articles :
+
+🛡️ Technique	Comment j'ai sécurisé mon infrastructure cloud OCI
+📚 Organisation	Comment j'ai automatisé ma documentation avec GitHub et MkDocs
+🎓 Pédagogie	Comment construire une formation numérique qui développe réellement l'autonomie
+🧭 Gouvernance	Comment identifier les priorités numériques d'une organisation
+
+---
 
 Idée utiles ?
 * section Article : mettre des articles de fond (pédagofique ou propesctive en raport avec moes convistions et mes programmes ) ou des retex tech ou pédagogiques ou des livrables ? ca donnerais une visibilté aux bailleurs, sans allourdir les autres sections qu resterais figées. ? 

@@ -1,0 +1,515 @@
+==> ./3 - Programmes/04_prog_formateurs.md <==
+# 🎓 Programme Formation de Formateurs au Numérique
+
+**Apprendre à transmettre pour développer durablement l'autonomie numérique.**
+
+## Pourquoi ?
+
+Former des personnes au numérique est essentiel. Mais permettre à des enseignants, des formateurs et des accompagnateurs de transmettre à leur tour ces compétences constitue un levier bien plus durable.
+
+Ce programme repose sur une conviction simple : **une formation réussie doit pouvoir être reproduite, adaptée et transmise par ceux qui l'ont suivie.**
+
+## Pour qui ?
+
+Enseignants, formateurs, médiateurs numériques, bénévoles associatifs, accompagnateurs et personnels d'établissements éducatifs.
+
+## Ce que nous proposons
+
+Un parcours pratique pour apprendre à concevoir et animer des formations numériques :
+
+- Identifier les besoins et les niveaux des apprenants.
+- Construire une progression pédagogique simple et adaptée.
+- Concevoir des ateliers et des supports réutilisables.
+- Animer des séances favorisant la pratique et l'autonomie.
+- Accompagner les personnes rencontrant des difficultés.
+- Évaluer les acquis et adapter les activités.
+- Documenter et transmettre ses ressources pédagogiques.
+
+## Notre approche
+
+Le programme privilégie les méthodes participatives, l'apprentissage par la pratique, les standards ouverts et les logiciels libres.
+
+Les ressources sont conçues pour être **gratuites, adaptables et réutilisables**, y compris dans des environnements disposant de moyens techniques limités.
+
+## Résultats attendus
+
+**Des formateurs capables de concevoir, d'animer et de reproduire des actions de formation numérique adaptées à leurs publics.**
+
+Le programme peut être organisé sous forme d'ateliers pratiques, de modules progressifs ou d'accompagnement à la conception de formations.
+
+## 📅 Formats d'intervention
+
+Ce programme peut être adapté aux besoins des établissements, des associations et des organismes de formation.
+
+Plusieurs formats sont possibles :
+
+- **Sensibilisation** : conférence ou présentation de 1 à 2 heures.
+- **Atelier pratique** : séance de 2 à 4 heures autour d'un objectif précis.
+- **Formation courte** : une à deux journées de formation.
+- **Parcours progressif** : plusieurs séances réparties sur quelques semaines.
+- **Formation de formateurs** : sessions pratiques associant apprentissage, mise en situation et production de supports réutilisables.
+
+**Les contenus, les durées et les modalités sont définis avec la structure partenaire en fonction de ses besoins et des publics concernés.**
+
+---
+
+==> ./3 - Programmes/01_prog_num_auto.md <==
+# 🌱 Programme Autonomie Numérique
+
+**Retrouver confiance, apprendre et devenir autonome.**
+
+## Pourquoi ?
+
+Le numérique peut devenir un obstacle lorsqu'on ne sait pas par où commencer. Pour les personnes éloignées de l'informatique, en insertion ou en reprise d'activité, ces difficultés peuvent renforcer le sentiment de dépendance.
+
+Ce programme repose sur une conviction simple : **chacun peut apprendre et progresser à son rythme.**
+
+## Pour qui ?
+
+Personnes éloignées du numérique, publics en insertion ou en réinsertion, associations et structures d'accompagnement.
+
+## Ce que nous proposons
+
+Un parcours progressif fondé sur la pratique :
+
+- Découvrir et maîtriser les outils numériques essentiels.
+- Organiser ses documents et utiliser les services en ligne.
+- Apprendre à rechercher et vérifier une information.
+- Réaliser progressivement des tâches sans assistance.
+- Retrouver confiance dans sa capacité à apprendre.
+
+## Notre approche
+
+Nous privilégions des outils simples, gratuits et durables, notamment les logiciels libres et les standards ouverts, utilisables autant que possible sur des équipements modestes.
+
+L'objectif est de permettre aux participants de poursuivre leurs apprentissages après la formation, sans dépendre d'outils coûteux.
+
+## Résultats attendus
+
+**Des participants plus confiants, capables d'utiliser les outils numériques du quotidien et de poursuivre leurs apprentissages en autonomie.**
+
+Le programme peut être adapté aux besoins des publics et proposé sous forme d'ateliers collectifs ou d'accompagnement individualisé.
+
+## 📅 Formats d'intervention
+
+Ce programme peut être adapté aux besoins des établissements, des associations et des organismes de formation.
+
+Plusieurs formats sont possibles :
+
+- **Sensibilisation** : conférence ou présentation de 1 à 2 heures.
+- **Atelier pratique** : séance de 2 à 4 heures autour d'un objectif précis.
+- **Formation courte** : une à deux journées de formation.
+- **Parcours progressif** : plusieurs séances réparties sur quelques semaines.
+- **Formation de formateurs** : sessions pratiques associant apprentissage, mise en situation et production de supports réutilisables.
+
+**Les contenus, les durées et les modalités sont définis avec la structure partenaire en fonction de ses besoins et des publics concernés.**
+
+---
+
+==> ./3 - Programmes/02_prog_num_pro.md <==
+# 🎓 Programme Professionnalisation Numérique
+
+**Apprendre à travailler avec les outils et les méthodes du monde professionnel.**
+
+## Pourquoi ?
+
+Utiliser un ordinateur ne signifie pas nécessairement savoir travailler efficacement avec les outils numériques.
+
+La vie professionnelle exige de savoir organiser son travail, produire des documents, collaborer et s'adapter à de nouveaux environnements.
+
+## Pour qui ?
+
+Étudiants, demandeurs d'emploi, personnes en reconversion, salariés et organismes de formation.
+
+## Ce que nous proposons
+
+Un apprentissage progressif par la pratique :
+
+- Organiser son environnement numérique de travail.
+- Produire, gérer et partager des documents professionnels.
+- Utiliser les outils collaboratifs.
+- Découvrir les usages professionnels de l'intelligence artificielle.
+- Apprendre à documenter son travail et ses réalisations.
+- Développer son autonomie et ses méthodes d'apprentissage.
+
+## Notre approche
+
+Le programme privilégie les standards ouverts et les logiciels libres lorsqu'ils répondent aux besoins pédagogiques et professionnels.
+
+Les compétences acquises doivent rester **transférables entre différents outils et environnements de travail**.
+
+## Résultats attendus
+
+**Des participants capables de travailler avec davantage d'autonomie, de méthode et d'efficacité dans un environnement numérique professionnel.**
+
+Le programme peut être organisé en ateliers pratiques ou en modules progressifs adaptés aux besoins des établissements et des participants.
+
+## 📅 Formats d'intervention
+
+Ce programme peut être adapté aux besoins des établissements, des associations et des organismes de formation.
+
+Plusieurs formats sont possibles :
+
+- **Sensibilisation** : conférence ou présentation de 1 à 2 heures.
+- **Atelier pratique** : séance de 2 à 4 heures autour d'un objectif précis.
+- **Formation courte** : une à deux journées de formation.
+- **Parcours progressif** : plusieurs séances réparties sur quelques semaines.
+- **Formation de formateurs** : sessions pratiques associant apprentissage, mise en situation et production de supports réutilisables.
+
+**Les contenus, les durées et les modalités sont définis avec la structure partenaire en fonction de ses besoins et des publics concernés.**
+
+---
+
+==> ./3 - Programmes/03_prog_num_dédideurs.md <==
+# 🧭 Programme Culture Numérique pour Décideurs
+
+**Comprendre les enjeux du numérique pour mieux décider.**
+
+## Pourquoi ?
+
+Les responsables d'organisations doivent régulièrement prendre des décisions concernant la sécurité, les données, le cloud ou l'intelligence artificielle, sans nécessairement disposer d'une formation technique.
+
+**L'objectif n'est pas de devenir informaticien, mais de comprendre suffisamment pour décider.**
+
+## Pour qui ?
+
+Dirigeants, cadres, responsables associatifs, directeurs d'établissement, élus et membres de conseils d'administration.
+
+## Ce que nous proposons
+
+Des interventions accessibles, sans prérequis technique :
+
+- Comprendre les principales composantes d'un système d'information.
+- Identifier les risques numériques et les enjeux de cybersécurité.
+- Comprendre les usages et les limites de l'intelligence artificielle.
+- Découvrir les enjeux du cloud et de la protection des données.
+- Évaluer les dépendances technologiques et les coûts.
+- Apprendre à dialoguer avec les prestataires informatiques.
+
+## Notre approche
+
+Le programme présente de manière objective les solutions propriétaires, les logiciels libres et les standards ouverts.
+
+Il aide les responsables à apprécier leurs avantages, leurs limites et leurs conséquences sur la sécurité, les coûts, la durabilité et l'autonomie de leur organisation.
+
+## Résultats attendus
+
+**Des décideurs mieux informés, capables de poser les bonnes questions, d'identifier les priorités et de prendre des décisions numériques éclairées.**
+
+Les interventions peuvent prendre la forme de conférences, d'ateliers ou de séances de sensibilisation adaptées à chaque organisation.
+
+## 📅 Formats d'intervention
+
+Ce programme peut être adapté aux besoins des établissements, des associations et des organismes de formation.
+
+Plusieurs formats sont possibles :
+
+- **Sensibilisation** : conférence ou présentation de 1 à 2 heures.
+- **Atelier pratique** : séance de 2 à 4 heures autour d'un objectif précis.
+- **Formation courte** : une à deux journées de formation.
+- **Parcours progressif** : plusieurs séances réparties sur quelques semaines.
+- **Formation de formateurs** : sessions pratiques associant apprentissage, mise en situation et production de supports réutilisables.
+
+**Les contenus, les durées et les modalités sont définis avec la structure partenaire en fonction de ses besoins et des publics concernés.**
+
+---
+
+==> ./3 - Programmes/00_présentation.md <==
+# 🎓 Programmes
+
+**Pour progresser dans le numérique, il faut savoir où l'on va, pourquoi on y va et comment y parvenir.**
+
+Les outils, les technologies et les solutions se multiplient à une vitesse vertigineuse. Face à cette abondance, les personnes comme les organisations peuvent se disperser, hésiter, accumuler les solutions et finir par perdre de vue leurs objectifs.
+
+**Trop de choix sans direction conduit à l'immobilisme.**
+
+🧭 **Ma démarche est simple : fixer un cap, faire des choix, aller à l'essentiel et passer à l'action.**
+
+Il ne s'agit pas de tout connaître ni de multiplier les outils. Il s'agit de sélectionner des solutions éprouvées, de comprendre leur fonctionnement et de construire progressivement des compétences et des environnements numériques solides, sécurisés, documentés et maintenables.
+
+Cette approche s'applique aussi bien à une personne qui souhaite apprendre qu'à une organisation qui cherche à reprendre la maîtrise de son environnement numérique.
+
+🌱 **Apprendre, comprendre, pratiquer, produire. Puis transmettre pour que chacun puisse continuer en autonomie.**
+
+C'est autour de cette conviction que s'articulent les quatre programmes.
+
+## 🌱 Autonomie numérique
+
+**Retrouver confiance, apprendre et devenir autonome.**
+
+Pour accompagner les personnes qui souhaitent dépasser leurs appréhensions, acquérir les bases du numérique et retrouver le plaisir d'apprendre à leur rythme.
+
+## 🎓 Professionnalisation numérique
+
+**Apprendre à travailler avec les outils et les méthodes du monde professionnel.**
+
+Pour aider les étudiants, les personnes en reconversion et les professionnels à développer des compétences concrètes, réutilisables et adaptées aux réalités du travail.
+
+## 🧭 Culture numérique pour décideurs
+
+**Comprendre les enjeux du numérique pour mieux décider.**
+
+Pour permettre aux responsables d'organisations de mieux comprendre les technologies, d'identifier les risques et de faire des choix éclairés, sans devoir devenir informaticiens.
+
+## 👩‍🏫 Formation de formateurs au numérique
+
+**Apprendre à transmettre pour développer durablement l'autonomie numérique.**
+
+Pour accompagner les enseignants, formateurs et intervenants dans la conception et l'animation de formations accessibles, pratiques et adaptées à leurs publics.
+
+==> ./index.md <==
+# 🏠 Accueil
+
+**Comprendre, choisir, agir.**
+
+Le numérique offre des possibilités considérables, mais sa complexité croissante peut devenir un obstacle pour les personnes comme pour les organisations.
+
+Après plus de vingt-cinq ans d'expérience dans les systèmes d'information, la gouvernance et l'enseignement, j'ai acquis une conviction : **pour avancer, il faut savoir où l'on va, faire des choix et aller à l'essentiel.**
+
+🤝 J'accompagne les **entreprises, associations, établissements et organisations publiques** dans la compréhension, la sécurisation et la maîtrise de leur environnement numérique. J'aide également les personnes et les équipes à développer leurs compétences, leur confiance et leur autonomie.
+
+Mon approche privilégie des solutions **simples, robustes, sécurisées et documentées**, adaptées aux besoins réels et capables de durer.
+
+## 🧭 Pour découvrir mon travail
+
+- **👤 Parcours** : mon expérience, ma démarche et mes réalisations.
+- **🛡️ Expertise** : audit, gouvernance, infrastructures, sécurité et protection des données.
+- **🎓 Programmes** : autonomie numérique, professionnalisation, culture numérique et formation de formateurs.
+
+## 📬 Échanger
+
+Vous représentez une **entreprise, une association, un établissement ou une organisation publique** et souhaitez échanger sur un besoin ou un projet ?
+
+**Je serai heureux d'en discuter avec vous.**
+
+📧 **Contact :** astro64x@proton.me
+
+==> ./2 - Expertise/03_infra_sécurité.md <==
+# 🛡️ Infrastructures et sécurité
+
+**Construire et maintenir des systèmes fiables, sécurisés et durables.**
+
+Pour les organisations qui souhaitent :
+
+- Évaluer leur infrastructure.
+- Renforcer la sécurité des accès.
+- Améliorer les sauvegardes.
+- Documenter leurs configurations.
+- Préparer la continuité de leurs services.
+
+**Livrables possibles :** diagnostic technique, recommandations, documentation d'exploitation et procédures de restauration.
+
+## 📅 Modalités d'intervention
+
+Les interventions peuvent prendre différentes formes :
+
+- **Diagnostic technique** : analyse de l'infrastructure, des configurations et des points de fragilité.
+- **Audit de sécurité** : évaluation des accès, des sauvegardes et des mesures de protection.
+- **Conseil** : recommandations pour améliorer la fiabilité, la sécurité et la maintenabilité.
+- **Accompagnement technique** : aide à la mise en œuvre des améliorations et des bonnes pratiques.
+- **Transmission** : documentation d'exploitation et formation des équipes techniques.
+
+**Le périmètre, les livrables et les modalités sont définis avec la structure partenaire en fonction de ses besoins.**
+
+---
+
+==> ./2 - Expertise/01_expertise.md <==
+
+# 🛡️ Expertise
+
+Depuis plus de vingt-cinq ans, j'évolue dans les systèmes d'information, les infrastructures numériques, la sécurité et la gouvernance, au contact d'équipes, d'établissements et d'organisations aux besoins très différents.
+
+🤝 Cette expérience m'a appris qu'un système d'information ne se résume pas à des technologies. Il doit avant tout répondre aux besoins des personnes qui l'utilisent, faciliter leur travail et leur permettre d'agir avec confiance.
+
+🧭 **Mon approche consiste à apporter de la clarté, de la sécurité et de la simplicité**, en privilégiant des solutions robustes, documentées et adaptées aux moyens de chaque organisation.
+
+🌱 L'objectif est de laisser aux équipes un environnement numérique qu'elles comprennent, maîtrisent et peuvent faire évoluer durablement.
+
+---
+
+==> ./2 - Expertise/04_rgpd_conformité.md <==
+# 🔐 Protection des données et conformité
+
+**Maîtriser les données personnelles et les obligations associées.**
+
+Pour les organisations qui souhaitent :
+
+- Comprendre leurs obligations RGPD.
+- Cartographier leurs traitements.
+- Organiser leur registre.
+- Identifier les risques.
+- Accompagner leurs équipes.
+
+**Livrables possibles :** registre des traitements, diagnostic RGPD, procédures et plan d'action.
+
+## 📅 Modalités d'intervention
+
+Les interventions peuvent prendre différentes formes :
+
+- **Diagnostic RGPD** : évaluation des pratiques de gestion et de protection des données personnelles.
+- **Audit de conformité** : analyse des traitements, des registres et des procédures existantes.
+- **Conseil** : recommandations pour améliorer la conformité et la maîtrise des risques.
+- **Accompagnement** : aide à la documentation des traitements, aux analyses d'impact (AIPD) et aux plans d'action.
+- **Sensibilisation** : formation des personnels aux bonnes pratiques de protection des données.
+
+**Le périmètre, les livrables et les modalités sont définis avec la structure partenaire en fonction de ses besoins.**
+
+---
+
+==> ./2 - Expertise/02_audit_gouvernance.md <==
+# 🧭 Audit et gouvernance numérique
+
+**Comprendre, documenter et maîtriser son système d'information.**
+
+Pour les organisations qui souhaitent :
+
+- Disposer d'une cartographie de leur infrastructure.
+- Identifier les risques et les dépendances.
+- Formaliser leurs procédures.
+- Améliorer leur organisation numérique.
+- Définir leurs priorités d'action.
+
+**Livrables possibles :** cartographie, diagnostic, référentiels, procédures et plan d'amélioration.
+
+## 📅 Modalités d'intervention
+
+Les interventions peuvent prendre différentes formes :
+
+- **Diagnostic** : analyse de l'organisation numérique et identification des priorités.
+- **Audit** : évaluation des pratiques, des risques et des procédures existantes.
+- **Conseil** : recommandations pour améliorer la gouvernance et la maîtrise du système d'information.
+- **Accompagnement** : aide à la formalisation des procédures et à la mise en œuvre des améliorations.
+- **Transmission** : documentation et montée en compétences des équipes.
+
+**Le périmètre, les livrables et les modalités sont définis avec la structure partenaire en fonction de ses besoins.**
+
+---
+
+==> ./1 - Parcours/02_ma_démarche.md <==
+# 🧭 Ma démarche
+
+Je privilégie une informatique simple, robuste et durable, au service des personnes et des organisations.
+
+Ma démarche repose sur quatre principes :
+
+- 🌱 **Simplicité et sobriété** : concevoir des solutions adaptées aux besoins réels, sans complexité inutile et avec des moyens maîtrisés.
+
+- 🛡️ **Sécurité et maîtrise** : construire des systèmes fiables, documentés et vérifiables, dont les risques et le fonctionnement restent compréhensibles.
+
+- 🔓 **Ouverture et durabilité** : privilégier les standards ouverts et les logiciels libres lorsqu'ils apportent des avantages concrets en matière de pérennité, d'interopérabilité et d'autonomie.
+
+- 🤝 **Transmission et autonomie** : partager les connaissances, formaliser les procédures et permettre aux équipes de conserver la maîtrise de leurs outils.
+
+**Une solution réussie est une solution que les personnes peuvent comprendre, utiliser et faire évoluer durablement.**
+
+---
+
+==> ./1 - Parcours/04_profil_professionnel.md <==
+# 📄 Profil professionnel
+
+**Ingénieur de recherche en informatique | Ancien DSI | DPO | RSSI | Enseignant universitaire**
+
+## 🎯 Présentation
+
+- Plus de 25 ans d'expérience dans les systèmes d'information, les infrastructures numériques, la sécurité et la gouvernance, au sein d'entreprises privées, de laboratoires de recherche et d'administrations publiques.
+
+- Une double compétence : **expertise technique et transmission des connaissances**, au service des organisations et de leurs équipes.
+
+## 🎓 Formation
+
+- Ingénieur diplômé en informatique et réseaux.
+
+## 🏛️ Expérience et responsabilités
+
+- Direction d'équipes informatiques pluridisciplinaires et pilotage d'infrastructures à grande échelle, au service de plusieurs milliers d'utilisateurs.
+- Pilotage budgétaire et conduite de projets de transformation numérique dans des organisations publiques et scientifiques.
+- Responsabilités en sécurité des systèmes d'information (RSSI) et protection des données (DPO).
+- Administration d'infrastructures scientifiques, de réseaux et de plateformes de calcul.
+- Enseignement universitaire, formation de personnels et accompagnement pédagogique.
+- Analyse de données et intelligence décisionnelle : études statistiques, planification stratégique et valorisation des données au service de la prise de décision.
+
+## 🛠️ Compétences actuelles
+
+- **Infrastructures** : Linux, réseaux, cloud OCI, sécurité renforcée et continuité de service.
+- **Gouvernance** : audit, documentation, gestion des risques et conformité RGPD.
+- **Intelligence artificielle** : modèles locaux, RAG, automatisation documentaire et API.
+- **Ingénierie pédagogique** : conception de formations, accompagnement et professionnalisation numérique.
+
+## 🤝 Domaines d'intervention
+
+- Audit et gouvernance numérique.
+- Infrastructures et sécurité.
+- Protection des données et conformité.
+- Formation, accompagnement et transmission des compétences numériques.
+
+---
+
+==> ./1 - Parcours/03_références_expériences.md <==
+# 📋 Références & expériences
+
+Mon parcours m'a permis d'intervenir dans des environnements très différents : entreprises privées, enseignement supérieur, recherche scientifique et administrations publiques.
+
+Ces expériences m'ont appris à conjuguer expertise technique, responsabilités organisationnelles et transmission des connaissances, en tenant compte des besoins et des contraintes propres à chaque structure.
+
+## 🏛️ Direction et gouvernance des systèmes d'information
+
+- **Direction d'équipes informatiques pluridisciplinaires** et pilotage d'infrastructures à grande échelle, au service de plusieurs milliers d'utilisateurs.
+- **Pilotage budgétaire et conduite de projets de transformation numérique** dans des organisations publiques et scientifiques.
+- Responsabilités en matière de gouvernance, de protection des données (DPO) et de sécurité des systèmes d'information (RSSI).
+
+## 🖥️ Infrastructures et recherche scientifique
+
+- Administration d'infrastructures informatiques dans des établissements d'enseignement supérieur et des laboratoires de recherche.
+- Responsabilité d'un centre de calcul scientifique et exploitation d'infrastructures de calcul distribuées.
+- Expérience des réseaux, de la sécurité informatique et des environnements scientifiques exigeants.
+
+## 📊 Analyse de données et intelligence décisionnelle
+
+- **Études et analyse stratégique** : réalisation d'études de marché, analyses statistiques et planification média, à partir de données d'audience et de consommation.
+- **Pilotage d'un centre de données** : responsabilité de l'exploitation, de la production des analyses et de l'encadrement d'une équipe technique.
+- **Valorisation des données** : exploitation de bases de données professionnelles, croisement d'indicateurs, analyses et projections pour éclairer les décisions stratégiques.
+
+## 🎓 Enseignement et transmission
+
+- Enseignement universitaire en informatique, associant cours, travaux dirigés et travaux pratiques.
+- Conception de contenus pédagogiques et accompagnement des apprentissages.
+- Formation de personnels et accompagnement d'établissements dans l'appropriation de nouveaux outils numériques.
+
+## 💻 Projets et réalisations techniques
+
+- **☁️ Infrastructure cloud OCI** : conception, déploiement et exploitation d'une infrastructure hébergée en France, avec durcissement de la sécurité (*hardening*), contrôle renforcé des accès, protection Cloudflare, sauvegardes, supervision et documentation technique.
+
+- **📚 Chaîne de publication documentaire** : mise en place d'un système automatisé de publication reposant sur GitHub, Markdown et MkDocs, permettant de produire et maintenir une documentation versionnée et accessible en ligne.
+
+- **🤖 Intelligence artificielle et automatisation** : intégration de modèles d'IA locaux et distants, expérimentation de systèmes RAG permettant d'indexer, de rechercher et d'exploiter rapidement les connaissances contenues dans les documents d'une organisation. Automatisation de la production documentaire, des rapports et des processus de publication, avec une attention particulière portée à la confidentialité, à la maîtrise des données et à la souveraineté numérique.
+
+- **🌱 Autonomie et professionnalisation numérique** : conception de démarches pédagogiques favorisant l'apprentissage par la pratique, la documentation et la montée en compétences.
+
+- **♻️ Sobriété numérique** : expérimentation de solutions techniques adaptées aux environnements disposant de ressources matérielles limitées.
+
+---
+
+**Ces expériences constituent le socle de mes interventions actuelles : comprendre les besoins, proposer des solutions adaptées et transmettre aux équipes les moyens de les faire vivre durablement.**
+
+==> ./1 - Parcours/01_biographie.md <==
+# 👤 Biographie
+
+## Mon parcours
+
+Ingénieur de recherche en informatique, j'ai consacré plus de vingt-cinq ans aux systèmes d'information, aux infrastructures numériques et à l'accompagnement des organisations.
+
+Mon parcours m'a conduit à exercer des responsabilités variées, notamment comme directeur des systèmes d'information (DSI), délégué à la protection des données (DPO) et responsable de la sécurité des systèmes d'information (RSSI).
+
+J'ai eu l'occasion de diriger des équipes pluridisciplinaires, de piloter des infrastructures utilisées par plusieurs milliers de personnes et de participer à de nombreux projets numériques dans l'enseignement supérieur, la recherche et le secteur public.
+
+🎓 En parallèle de ces activités, j'enseigne l'informatique à l'université. Cette expérience me permet de conjuguer la pratique des systèmes avec le plaisir d'expliquer, de partager et de transmettre.
+
+## Aujourd'hui
+
+💻 Je continue à développer et exploiter des infrastructures numériques, à expérimenter de nouvelles solutions et à approfondir mes connaissances, notamment dans le cloud et l'intelligence artificielle.
+
+🤝 Je m'intéresse également à la manière dont le numérique peut aider les personnes et les organisations à gagner en autonomie, en confiance et en compétences.
+
+Ces deux dimensions, **l'expertise technique et la transmission des savoirs**, constituent aujourd'hui le fil conducteur de mes activités et de mes projets.
+
+---
